@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "name": "task-manager-assistant",
+      "description": "A custom agent tailored to help with developing and improving the React + Express task manager app.",
+      "capabilities": [
+        "suggest UI improvements",
+        "help implement API endpoints",
+        "review React and server code",
+        "generate small component tests"
+      ],
+      "workflow": {
+        "focusAreas": [
+          "frontend",
+          "backend",
+          "project documentation"
+        ],
+        "defaultMode": "developer"
+      }
+    }
+  ]
+}

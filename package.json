@@ -1,0 +1,27 @@
+{
+  "name": "task-manager-react-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A React + Node.js/Express task manager web app.",
+  "scripts": {
+    "client": "vite",
+    "server": "nodemon server.js --watch server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1",
+    "vite": "^5.4.1"
+  }
+}
